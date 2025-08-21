@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>เว็บไซต์ WOW</title>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+body {margin:0;font-family:'Prompt',sans-serif;background:linear-gradient(135deg,#667eea,#764ba2);color:white;}
+nav {background:rgba(0,0,0,0.5);display:flex;justify-content:center;padding:1rem;position:sticky;top:0;z-index:100;}
+nav a {color:white;text-decoration:none;margin:0 15px;font-weight:500;padding:5px 10px;border-radius:5px;transition:all 0.3s ease;cursor:pointer;}
+nav a:hover {background:rgba(255,255,255,0.2);color:#ffd700;}
+section {display:none;padding:40px 20px;max-width:900px;margin:auto;}
+section.active {display:block;}
+.hero {text-align:center;}
+.hero img {max-width:200px;border-radius:50%;margin-bottom:20px;border:5px solid rgba(255,255,255,0.3);}
+h2 {border-bottom:2px solid rgba(255,255,255,0.3);padding-bottom:5px;margin-bottom:15px;}
+ul {list-style:disc inside;}
+</style>
+</head>
+<body>
+
+<!-- เมนูนำทาง -->
+<nav>
+    <a onclick="showPage('home')">หน้าแรก</a>
+    <a onclick="showPage('education')">การศึกษา</a>
+    <a onclick="showPage('travel')">สถานที่ท่องเที่ยว</a>
+    <a onclick="showPage('interests')">ความสนใจ</a>
+    <a onclick="showPage('contact')">ติดต่อ</a>
+</nav>
+
+<!-- หน้าแรก -->
+<section id="home" class="active">
+  <div class="hero">
+    <img src="https://lh3.googleusercontent.com/a/ACg8ocIRhvken1xHq6jwLbDjipdkdd1LP_ti0CgWU0-kOW3HoMgoubI=s288-c-no" alt="รูปส่วนตัว">
+    <h1>สวัสดีครับ ผมชื่อ นายวัชรกร พรมปา</h1>
+    <p>อายุ 16 ปัจจุบันศึกษา/ทำงานที่ <strong>วิทยาลัยพณิชยการอินทราชัย / ปั้มบางจาก สาขากม.14</strong></p>
+  </div>
+</section>
+
+<!-- การศึกษา -->
+<section id="education">
+  <h2>การศึกษา</h2>
+  <ul>
+    <li><strong>โรงเรียน:</strong> วิทยาลัยพณิชยการอินทราชัย — จบมัธยมศึกษาตอนต้น โรงเรียนคลองกุ่ม(เสรีไทย อนุสรณ์)</li>
+    <li>เรียนรู้ด้านเทคโนโลยี การเขียนโปรแกรม การออกแบบเว็บไซต์</li>
+    <li>ทำโปรเจกต์เพื่อพัฒนาทักษะ เช่น การสร้างเว็บไซต์ แอปพลิเคชัน และการวิเคราะห์ข้อมูล</li>
+    <li><strong>ความรู้เสริม:</strong> ภาษาอังกฤษ, การสื่อสาร, การทำงานเป็นทีม</li>
+  </ul>
+</section>
+
+<!-- สถานที่ท่องเที่ยว -->
+<section id="travel">
+  <h2>น้ำตกศิลาเพรชน่าน</h2>
+  <img src="https://cms.dmpcdn.com/travel/2022/06/27/9eed0c90-f5d4-11ec-b5bd-b74a119d3618_webp_original.jpg" alt="น้ำตกศิลาเพรชน่าน" style="width:100%;max-width:800px;border-radius:15px;margin-bottom:20px;">
+  <ul>
+    <li>น้ำตกสวยงาม ท่ามกลางธรรมชาติของจังหวัดน่าน</li>
+    <li>มีเส้นทางเดินป่าและจุดชมวิวที่น่าตื่นตาตื่นใจ</li>
+    <li>เป็นสถานที่ผ่อนคลายและถ่ายภาพสวย ๆ</li>
+  </ul>
+</section>
+
+<!-- ความสนใจ -->
+<section id="interests">
+  <h2>ความสนใจ</h2>
+  <ul>
+    <li>เทคโนโลยีและการเขียนโปรแกรม</li>
+    <li>การออกแบบเว็บไซต์</li>
+    <li>กีฬา เช่น ฟุตบอล บาสเกตบอล</li>
+    <li>ถ่ายภาพและท่องเที่ยว</li>
+    <li>ฟังเพลงและเล่นดนตรี</li>
+  </ul>
+</section>
+
+<!-- ติดต่อ -->
+<section id="contact">
+  <h2>ติดต่อฉัน</h2>
+  <p><strong>อีเมล:</strong> watcharakorn.prompa@intrachai.ac.th</p>
+  <p><strong>โทรศัพท์:</strong> 093-128-2574</p>
+  <p><strong>Facebook / Line / Social Media:</strong> watcharakorn prompa</p>
+</section>
+
+<script>
+function showPage(pageId) {
+  document.querySelectorAll("section").forEach(sec => sec.classList.remove("active"));
+  document.getElementById(pageId).classList.add("active");
+}
+</script>
+
+</body>
+</html>
